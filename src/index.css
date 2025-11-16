@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #6366f1;
+}
+
+/* Premium Layout */
+.section-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 6rem 2rem;
+}
+
+.content-box {
+  max-width: 800px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Education Cards */
+.grid-container {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card-box {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.card-title {
+  font-size: 1.4rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.card-year {
+  font-size: 0.95rem;
+  color: #777;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  color: #444;
+}
+
+.card-sub {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Skills Grid */
+.skills-grid {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.skill-box {
+  padding: 1rem;
+  text-align: center;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #ddd;
+  font-weight: 600;
+  color: #333;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  cursor: default;
+}
+.skill-card {
+  perspective: 1000px;
+  transition: 0.4s ease;
+}
+
+.skill-card:hover {
+  box-shadow: 0px 0px 20px rgba(0, 153, 255, 0.4);
+}
